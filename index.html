@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Aqil Aiman — Software Engineer</title>
+<meta name="description" content="Portfolio of Muhammad Aqil Aiman Bin Arifin — Software Engineering student &amp; developer building web and mobile systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-overlay" aria-hidden="true"></div>
+
+<!-- ===== NAV ===== -->
+<header class="site-nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-mark">MAA<span>/</span>01</a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#stack">Stack</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">SHEET 01 / 05 — TITLE BLOCK</p>
+      <h1 class="hero-title">
+        Muhammad Aqil<br>Aiman <span class="outline-text">Arifin</span>
+      </h1>
+      <p class="hero-role">Software Engineer — Web &amp; Mobile Systems</p>
+      <p class="hero-desc">
+        Computer Science (Software Engineering) student and developer based in Sabah, Malaysia.
+        I design and build full-stack systems — from Laravel APIs and React dashboards to
+        Flutter and Kotlin mobile apps — currently interning at Apploqic Technologies.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View projects</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+      <div class="hero-meta">
+        <span>Sandakan , Sabah, MY</span>
+        <span class="dot">&middot;</span>
+        <span>CGPA 3.2 · UMS</span>
+        <span class="dot">&middot;</span>
+        <span>Available for internships &amp; junior roles</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SIGNATURE: SYSTEM SCHEMATIC ===== -->
+  <section class="schematic" id="stack">
+    <p class="section-label">SHEET 02 / 05 — SYSTEM SCHEMATIC</p>
+    <h2 class="section-title">How the stack fits together</h2>
+    <p class="section-sub">A rough elevation of the systems I build with — read it like a wiring diagram, not a resume list.</p>
+
+    <div class="diagram-wrap">
+      <svg id="schematicSvg" viewBox="0 0 1000 460" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Diagram showing the technology stack: mobile apps, web frontend, backend API, and database, all connected through an authentication layer.">
+
+        <!-- connecting lines (drawn first, under nodes) -->
+        <g class="wires" stroke-width="1.5" fill="none">
+          <path class="wire" data-delay="0" d="M 195 120 L 195 210 L 500 210" />
+          <path class="wire" data-delay="1" d="M 500 120 L 500 210" />
+          <path class="wire" data-delay="2" d="M 805 120 L 805 210 L 500 210" />
+          <path class="wire" data-delay="3" d="M 500 210 L 500 300" />
+          <path class="wire" data-delay="4" d="M 500 300 L 500 360" />
+        </g>
+
+        <!-- dimension ticks -->
+        <g class="ticks" stroke-width="1">
+          <line x1="188" y1="120" x2="202" y2="120"/>
+          <line x1="493" y1="120" x2="507" y2="120"/>
+          <line x1="798" y1="120" x2="812" y2="120"/>
+        </g>
+
+        <!-- Node: Mobile -->
+        <g class="node" data-node="0">
+          <rect x="110" y="60" width="170" height="60" rx="2"/>
+          <text x="195" y="86" text-anchor="middle" class="node-title">MOBILE</text>
+          <text x="195" y="104" text-anchor="middle" class="node-sub">Flutter · Kotlin / Compose</text>
+        </g>
+
+        <!-- Node: Web -->
+        <g class="node" data-node="1">
+          <rect x="415" y="60" width="170" height="60" rx="2"/>
+          <text x="500" y="86" text-anchor="middle" class="node-title">WEB CLIENT</text>
+          <text x="500" y="104" text-anchor="middle" class="node-sub">React · Blade · JS</text>
+        </g>
+
+        <!-- Node: Mobile 2 label removed, third node -->
+        <g class="node" data-node="2">
+          <rect x="720" y="60" width="170" height="60" rx="2"/>
+          <text x="805" y="86" text-anchor="middle" class="node-title">ADMIN / OPS</text>
+          <text x="805" y="104" text-anchor="middle" class="node-sub">Dashboards · Analytics</text>
+        </g>
+
+        <!-- Node: Auth layer -->
+        <g class="node node-accent" data-node="3">
+          <rect x="415" y="210" width="170" height="60" rx="2"/>
+          <text x="500" y="236" text-anchor="middle" class="node-title">AUTH LAYER</text>
+          <text x="500" y="254" text-anchor="middle" class="node-sub">Sanctum · OAuth · RBAC</text>
+        </g>
+
+        <!-- Node: API -->
+        <g class="node" data-node="4">
+          <rect x="415" y="300" width="170" height="60" rx="2"/>
+          <text x="500" y="326" text-anchor="middle" class="node-title">API / BACKEND</text>
+          <text x="500" y="344" text-anchor="middle" class="node-sub">Laravel · PHP</text>
+        </g>
+
+        <!-- Node: DB -->
+        <g class="node" data-node="5">
+          <rect x="415" y="390" width="170" height="55" rx="2"/>
+          <text x="500" y="415" text-anchor="middle" class="node-title">DATA</text>
+          <text x="500" y="432" text-anchor="middle" class="node-sub">MySQL · Firebase · sqflite</text>
+        </g>
+      </svg>
+    </div>
+    <p class="diagram-caption">Same auth layer and API power both the mobile apps and the web dashboards — one backend, several front doors.</p>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <p class="section-label">SHEET 03 / 05 — SPECIFICATION</p>
+    <div class="about-grid">
+      <div class="about-copy">
+        <h2 class="section-title">About</h2>
+        <p>
+          I'm a final-year Computer Science (Software Engineering) student at Universiti Malaysia Sabah,
+          currently working as a Software Engineer Intern at Apploqic Technologies. I like taking a system
+          from a client requirement or a rough idea all the way to something people actually use &mdash;
+          schema design, auth, the API, the interface, and the small operational details in between.
+        </p>
+        <p>
+          My work spans Laravel/PHP backends, React and vanilla JS frontends, and Flutter/Kotlin mobile apps,
+          usually for real operational use cases: booking systems, point-of-sale terminals, food ordering,
+          and property management platforms. I also spent time freelancing in video and poster design, which
+          shows up in how much I care about the small visual details of what I build.
+        </p>
+        <ul class="about-facts">
+          <li><span>Based in</span> Sandakan, Sabah, Malaysia</li>
+          <li><span>Studying</span> BCS (Hons) Software Engineering, UMS &mdash; CGPA 3.2</li>
+          <li><span>Languages</span> English &amp; Bahasa Malaysia</li>
+          <li><span>Also</span> Commissioned Leftenan Muda, PALAPES Udara (PSSTUDM)</li>
+        </ul>
+      </div>
+      <div class="about-panel">
+        <div class="panel-row"><span>Frontend</span><strong>React · JS · HTML/CSS</strong></div>
+        <div class="panel-row"><span>Backend</span><strong>Laravel · PHP · MySQL</strong></div>
+        <div class="panel-row"><span>Mobile</span><strong>Flutter · Kotlin (Compose)</strong></div>
+        <div class="panel-row"><span>Auth</span><strong>Sanctum · OAuth · RBAC</strong></div>
+        <div class="panel-row"><span>Tools</span><strong>Git · Postman · Scribe</strong></div>
+        <div class="panel-row"><span>Other</span><strong>WordPress/Elementor · Canva · CapCut</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section class="experience" id="experience">
+    <p class="section-label">SHEET 04 / 05 — REVISION HISTORY</p>
+    <h2 class="section-title">Experience</h2>
+
+    <div class="timeline">
+      <article class="tl-item">
+        <div class="tl-date">MAR 2026 &mdash; AUG 2026</div>
+        <div class="tl-body">
+          <h3>Software Engineer Intern <span>&middot; Apploqic Technologies PLT</span></h3>
+          <ul>
+            <li>Built and maintained web applications with Laravel, PHP, MySQL, HTML, CSS and JavaScript for internal and client projects.</li>
+            <li>Implemented authentication and role-based access control across multiple systems, including a point-of-sale API and a strata property management platform.</li>
+            <li>Handled database design, schema creation and migrations for several client applications.</li>
+            <li>Collaborated with team members to identify, debug and resolve software issues, improving system reliability and performance.</li>
+            <li>Performed routine website maintenance, bug fixing and performance improvements &mdash; including diagnosing hosting/server issues and supporting malware investigation and website recovery.</li>
+            <li>Customised and maintained WordPress sites using Elementor, including layout, content and responsive fixes.</li>
+            <li>Configured and troubleshot email services (Outlook IMAP setup and related issues), plus general security checks and hosting-related troubleshooting.</li>
+            <li>Contributed to project documentation, technical manuals and system testing to ensure software quality, and collaborated with the team using Git in an agile workflow.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="tl-item">
+        <div class="tl-date">2025 &mdash; 2026</div>
+        <div class="tl-body">
+          <h3>Freelance Video &amp; Poster Editor <span>&middot; Pheonyland (Remote)</span></h3>
+          <ul>
+            <li>Produced short-form promotional videos in CapCut, including transitions, effects and colour grading.</li>
+            <li>Designed posters and social media graphics in Canva with consistent branding for clients.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="projects" id="projects">
+    <p class="section-label">SHEET 05 / 05 — DETAIL VIEWS</p>
+    <h2 class="section-title">Selected projects</h2>
+
+    <div class="project-grid">
+
+      <article class="project-card featured">
+        <div class="pc-top">
+          <span class="pc-tag">Final Year Project</span>
+          <span class="pc-stack">Laravel · MySQL · HTML/CSS</span>
+        </div>
+        <h3>GoRentUMS</h3>
+        <p>Campus item rental platform letting UMS students list, browse and rent items peer-to-peer, with a secure login/register system and availability management.</p>
+      </article>
+
+      <article class="project-card">
+        <div class="pc-top">
+          <span class="pc-tag">Internship</span>
+          <span class="pc-stack">Laravel · Sanctum</span>
+        </div>
+        <h3>POS Backend API</h3>
+        <p>Point-of-sale backend with separate owner, admin and terminal roles &mdash; inventory tracking, terminal management, and a checkout/receipt flow supporting DuitNow QR and cash.</p>
+      </article>
+
+      <article class="project-card">
+        <div class="pc-top">
+          <span class="pc-tag">Internship</span>
+          <span class="pc-stack">Laravel · Scribe</span>
+        </div>
+        <h3>Strata AI Ops Backend</h3>
+        <p>Backend for a strata property management system, including a facility booking module and documented API endpoints for client integration.</p>
+      </article>
+
+      <article class="project-card">
+        <div class="pc-top">
+          <span class="pc-tag">Internship</span>
+          <span class="pc-stack">React · Laravel</span>
+        </div>
+        <h3>LokalFood</h3>
+        <p>Food ordering &amp; delivery platform with a React frontend and Laravel/Sanctum backend &mdash; cart and checkout flows, order tracking, and a restaurant owner dashboard.</p>
+      </article>
+
+
+      <article class="project-card">
+        <div class="pc-top">
+          <span class="pc-tag">Internship</span>
+          <span class="pc-stack">Flutter · sqflite</span>
+        </div>
+        <h3>Apploqic POS System</h3>
+        <p>Flutter POS terminal app using flutter, dart language, sqflite for local storage, built against a Postman-documented API collection.</p>
+      </article>
+
+      <article class="project-card">
+        <div class="pc-top">
+          <span class="pc-tag">Coursework</span>
+          <span class="pc-stack">IoT</span>
+        </div>
+        <h3>Smart Water Tank IoT</h3>
+        <p>IoT-based monitoring system that tracks water level and condition in real time.</p>
+      </article>
+
+      <article class="project-card">
+        <div class="pc-top">
+          <span class="pc-tag">Internship</span>
+          <span class="pc-stack">WordPress · Elementor</span>
+        </div>
+        <h3>WordPress Site Maintenance</h3>
+        <p>Built and maintained corporate WordPress sites &mdash; responsive layouts, content updates and general performance/security upkeep.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="education" id="education">
+    <p class="section-label">APPENDIX A — EDUCATION</p>
+    <h2 class="section-title">Education</h2>
+    <div class="edu-list">
+      <div class="edu-item">
+        <div class="edu-date">OCT 2022 &mdash; Present</div>
+        <div>
+          <h3>Universiti Malaysia Sabah, Kota Kinabalu</h3>
+          <p>Bachelor of Computer Science (Hons), Software Engineering &mdash; CGPA 3.2</p>
+          <p class="edu-note">Coursework: IoT, Data Structures &amp; Algorithms, Object-Oriented Programming</p>
+        </div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-date">2021 &mdash; 2022</div>
+        <div>
+          <h3>Kolej Matrikulasi Labuan (KML)</h3>
+          <p>Matriculation, Physical Science (Module 2) &mdash; CGPA 3.63 · MUET Band 4.5</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <footer class="contact" id="contact">
+    <p class="section-label">APPENDIX B — CONTACT</p>
+    <h2 class="section-title">Let's build something</h2>
+    <p class="contact-sub">Open to internships, junior developer roles, and freelance web/mobile work.</p>
+    <div class="contact-links">
+      <a href="mailto:aqilaimanarifin56@gmail.com">aqilaimanarifin56@gmail.com</a>
+      <a href="tel:+6011360101137">011&#8209;3610&#8209;1137</a>
+      <a href="https://www.linkedin.com/in/muhammad-aqil-aiman-arifin-460066254" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="foot-note">&copy; <span id="year"></span> Muhammad Aqil Aiman Bin Arifin &middot; Sandakan, Sabah</p>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
